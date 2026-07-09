@@ -1,0 +1,1013 @@
+body{
+    background-color: #f5f5f5;
+}
+
+.navbar{
+    padding: 15px 0;
+}
+
+.navbar-brand{
+    font-size: 1.6rem;
+    letter-spacing: 1px;
+}
+
+.nav-link{
+    margin: 0 10px;
+    transition: .3s;
+    font-weight: 500;
+}
+
+.nav-link:hover{
+    color: #0d6efd !important;
+}
+
+.btn{
+    border-radius: 25px;
+    padding: 8px 20px;
+}
+
+.custom-btn{
+    background-color: #f5f5f5;
+    border-radius: 50px;
+    color: black;
+    padding: 0%;
+}
+.custon-btn{
+    background-color: #20b6c4;
+    border-radius: 50px;
+    color: black;
+    padding: 0%;
+}
+.navside{
+    background-color: #0c2a2d;
+}
+.navbar{
+    padding:15px 0;
+    animation:slideDown .8s ease;
+}
+
+@keyframes slideDown{
+
+    from{
+        opacity:0;
+        transform:translateY(-40px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+
+}
+.navbar-brand{
+    font-size:1.6rem;
+    letter-spacing:1px;
+    transition:.3s;
+}
+
+.navbar-brand:hover{
+    transform:scale(1.08);
+}
+.nav-link{
+    position:relative;
+}
+
+.nav-link::after{
+
+    content:"";
+
+    position:absolute;
+
+    left:50%;
+
+    bottom:-5px;
+
+    width:0;
+
+    height:2px;
+
+    background:#0d6efd;
+
+    transform:translateX(-50%);
+
+    transition:.3s;
+
+}
+
+.nav-link:hover::after{
+
+    width:80%;
+
+}
+.custom-btn,
+.custon-btn{
+
+    transition:.3s;
+
+}
+
+.custom-btn:hover,
+.custon-btn:hover{
+
+    transform:translateY(-3px);
+
+    box-shadow:0 8px 20px rgba(0,0,0,.2);
+
+}
+.navside{
+
+    background:rgba(12,42,45,.95);
+
+    backdrop-filter:blur(10px);
+
+}
+.navbar-brand{
+
+    animation:float 4s ease-in-out infinite;
+
+}
+
+@keyframes float{
+
+    0%,100%{
+        transform:translateY(0);
+    }
+
+    50%{
+        transform:translateY(-3px);
+    }
+
+}
+.nav-item{
+
+    opacity:0;
+
+    animation:fadeIn .6s forwards;
+
+}
+
+.nav-item:nth-child(1){
+    animation-delay:.1s;
+}
+
+.nav-item:nth-child(2){
+    animation-delay:.2s;
+}
+
+.nav-item:nth-child(3){
+    animation-delay:.3s;
+}
+
+.nav-item:nth-child(4){
+    animation-delay:.4s;
+}
+
+.nav-item:nth-child(5){
+    animation-delay:.5s;
+}
+
+.nav-item:nth-child(6){
+    animation-delay:.6s;
+}
+
+@keyframes fadeIn{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(-15px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+.hero{
+    background-image: url("../../img/images.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    padding:120px 0;
+    min-height: 70vh;
+}
+.title-lines{
+    display:inline-block;
+    position:relative;
+    margin-bottom:35px;
+}
+
+.title-lines::before{
+    content:"";
+    position:absolute;
+
+    bottom:-10px;
+    left:20px;
+
+    width:90px;
+    height:4px;
+
+    background:#0d6efd;
+
+    border-radius:50px;
+}
+
+.title-lines::after{
+    content:"";
+    position:absolute;
+
+    bottom:-17px;
+    left:40px;
+
+    width:90px;
+    height:4px;
+
+    background:#20b6c4;
+
+    border-radius:50px;
+}
+.title-lines::before{
+    left:25%;
+    width:90px;
+}
+
+.title-lines::after{
+    left:40%;
+    width:90px;
+}
+.analyse{
+    background: 
+    linear-gradient(
+        rgba(0,0,0,.5),
+        rgba(0,0,0,.5)
+    ),
+    url(../../img/trois\ personnes.jpg);
+    background-size: cover;
+    background-position: center;
+    color: #fff;
+    min-height: 70vh;
+}
+.bar{
+    width:100%;
+    height:18px;
+    background:#ddd;
+    border-radius:50px;
+    overflow:hidden;
+}
+
+.fill{
+    width:0;
+    height:100%;
+    background:#21c9a2;
+    border-radius:50px;
+    color:white;
+    font-size:12px;
+    font-weight:bold;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    transition:width 2s ease;
+}
+.blog{
+    background-color: #21c9a2;
+}
+.team-card{
+    position:relative;
+    width:300px;
+    height:300px;
+    overflow:hidden;
+    border-radius:15px;
+}
+
+
+.photo{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+
+
+.overlay{
+    position:absolute;
+    bottom:-100%;
+    left:0;
+
+    width:100%;
+    background:rgba(0,0,0,.7);
+    color:white;
+    text-align:center;
+
+    padding:20px;
+
+    transition:.4s;
+}
+
+
+.team-card:hover .overlay{
+    bottom:0;
+}
+
+.client-img{
+
+    width:100px;
+
+    height:100px;
+
+    object-fit:cover;
+
+}
+
+
+.testimonials{
+
+    background:#f5f5f5;
+
+}
+
+
+.carousel-item{
+
+    min-height:300px;
+
+}
+.carousel-control-prev-icon,
+.carousel-control-next-icon{
+    background-color:#0d6efd;
+    border-radius:50%;
+    width:40px;
+    height:40px;
+    background-size:60%;
+}
+.Flyer{
+    background: 
+    linear-gradient(
+        rgba(0,0,0,.5),
+        rgba(0,0,0,.5)
+    ),
+    url(../../img/trois\ personnes.jpg);
+    background-size: cover;
+    background-position: center;
+    color: #fff;
+    min-height: 70vh;
+}
+.social-icons a{
+
+    display:inline-flex;
+
+    width:45px;
+    height:45px;
+
+    justify-content:center;
+    align-items:center;
+
+    background:#2eb897;
+
+    color:white;
+
+    border-radius:50%;
+
+    margin-right:10px;
+
+    text-decoration:none;
+
+    transition:.3s;
+
+}
+
+
+.social-icons a:hover{
+
+    transform:translateY(-5px);
+
+    background:#0d6efd;
+
+}
+
+
+
+.input-group .form-control{
+
+    border-radius:30px 0 0 30px;
+
+    padding:12px 20px;
+
+}
+
+
+.input-group .btn{
+
+    border-radius:0 30px 30px 0;
+
+    padding:12px 25px;
+
+}
+
+
+
+
+
+
+
+
+/* Animation du logo à l'arrivée */
+.navbar-brand{
+    animation: logoAppear 1s ease forwards;
+}
+
+
+@keyframes logoAppear{
+
+    from{
+        opacity:0;
+        transform:scale(.7);
+    }
+
+    to{
+        opacity:1;
+        transform:scale(1);
+    }
+
+}
+
+
+/* Effet sur les boutons du menu */
+
+.custom-btn,
+.custon-btn{
+
+    position:relative;
+    overflow:hidden;
+
+}
+
+
+/* effet lumière au survol */
+
+.custom-btn::before,
+.custon-btn::before{
+
+    content:"";
+
+    position:absolute;
+
+    top:0;
+    left:-100%;
+
+    width:50%;
+    height:100%;
+
+    background:rgba(255,255,255,.4);
+
+    transform:skewX(-25deg);
+
+    transition:.5s;
+
+}
+
+
+.custom-btn:hover::before,
+.custon-btn:hover::before{
+
+    left:130%;
+
+}
+
+
+
+/* Le bouton connexion respire légèrement */
+
+.custon-btn:last-child{
+
+    animation:pulse 2s infinite;
+
+}
+
+
+@keyframes pulse{
+
+    0%{
+        box-shadow:0 0 0 0 rgba(32,182,196,.5);
+    }
+
+    70%{
+        box-shadow:0 0 0 12px rgba(32,182,196,0);
+    }
+
+    100%{
+        box-shadow:0 0 0 0 rgba(32,182,196,0);
+    }
+
+}
+/* HERO */
+
+.hero{
+
+    position:relative;
+
+    display:flex;
+
+    align-items:center;
+
+    min-height:70vh;
+
+    overflow:hidden;
+
+}
+
+
+/* effet zoom lent sur le fond */
+
+.hero::before{
+
+    content:"";
+
+    position:absolute;
+
+    inset:0;
+
+    background-image:url("../../img/images.jpg");
+
+    background-size:cover;
+
+    background-position:center;
+
+    animation:zoomHero 15s infinite alternate;
+
+    z-index:-2;
+
+}
+
+
+.hero::after{
+
+    content:"";
+
+    position:absolute;
+
+    inset:0;
+
+    background:rgba(0,0,0,.45);
+
+    z-index:-1;
+
+}
+
+
+
+@keyframes zoomHero{
+
+    from{
+
+        transform:scale(1);
+
+    }
+
+    to{
+
+        transform:scale(1.1);
+
+    }
+
+}
+
+
+
+/* texte hero */
+
+.hero-content{
+
+    color:white;
+
+    animation:heroAppear 1.2s ease;
+
+}
+
+
+
+.hero-content h1{
+
+    font-size:3rem;
+
+}
+
+
+
+.hero-content p{
+
+    font-size:1.2rem;
+
+}
+
+
+
+@keyframes heroAppear{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(50px);
+
+    }
+
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+
+
+
+.hero-btn{
+
+    background:#21c9a2;
+
+    color:white;
+
+    border:none;
+
+    padding:12px 35px;
+
+    border-radius:50px;
+
+    transition:.4s;
+
+}
+
+
+
+.hero-btn:hover{
+
+    transform:translateY(-5px);
+
+    box-shadow:0 10px 25px rgba(33,201,162,.4);
+
+}
+
+
+
+/* ABOUT */
+
+.aboutflyer{
+
+    background:#fff;
+
+    overflow:hidden;
+
+}
+
+
+
+.about-content{
+
+    animation:aboutFade 1s ease;
+
+}
+
+
+
+.about-content h2{
+
+    position:relative;
+
+    display:inline-block;
+
+}
+
+
+
+.about-content h2::after{
+
+    content:"";
+
+    position:absolute;
+
+    width:0;
+
+    height:3px;
+
+    background:#21c9a2;
+
+    bottom:-10px;
+
+    left:50%;
+
+    transform:translateX(-50%);
+
+    transition:.5s;
+
+}
+
+
+.about-content:hover h2::after{
+
+    width:100%;
+
+}
+
+
+
+@keyframes aboutFade{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(40px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+.heading-card{
+
+    text-align:center;
+
+    padding:35px 20px;
+
+    position:relative;
+
+    overflow:hidden;
+
+    transition:.5s;
+
+    opacity:0;
+
+    animation:headingAppear .8s forwards;
+
+}
+
+
+/* apparition progressive */
+
+.heading-card:nth-child(1){
+
+    animation-delay:.2s;
+
+}
+
+
+.heading-card:nth-child(2){
+
+    animation-delay:.4s;
+
+}
+
+
+.heading-card:nth-child(3){
+
+    animation-delay:.6s;
+
+}
+
+
+
+@keyframes headingAppear{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(50px);
+
+    }
+
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+
+
+
+/* icônes */
+
+.heading-card h1 i{
+
+    color:#21c9a2;
+
+    font-size:45px;
+
+    transition:.5s;
+
+}
+
+
+
+
+/* effet carte */
+
+.heading-card:hover{
+
+    transform:translateY(-15px);
+
+    background:white;
+
+    border-radius:20px;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.15);
+
+}
+
+
+
+/* animation icône */
+
+.heading-card:hover h1 i{
+
+    transform:scale(1.2) rotate(10deg);
+
+}
+
+
+
+/* effet lumière */
+
+.heading-card::before{
+
+    content:"";
+
+    position:absolute;
+
+    top:0;
+
+    left:-100%;
+
+    width:60%;
+
+    height:100%;
+
+    background:rgba(255,255,255,.5);
+
+    transform:skewX(-25deg);
+
+    transition:.7s;
+
+}
+
+
+
+.heading-card:hover::before{
+
+    left:130%;
+
+}
+
+/* Animation au scroll */
+
+.reveal{
+
+    opacity:0;
+
+    transform:translateY(80px);
+
+    transition:all 1s ease;
+
+}
+
+
+.reveal.active{
+
+    opacity:1;
+
+    transform:translateY(0);
+
+}
+
+
+
+/* Variantes */
+
+.reveal-left{
+
+    opacity:0;
+
+    transform:translateX(-80px);
+
+    transition:1s ease;
+
+}
+
+
+.reveal-left.active{
+
+    opacity:1;
+
+    transform:translateX(0);
+
+}
+
+
+
+.reveal-right{
+
+    opacity:0;
+
+    transform:translateX(80px);
+
+    transition:1s ease;
+
+}
+
+
+.reveal-right.active{
+
+    opacity:1;
+
+    transform:translateX(0);
+
+}
+
+
+
+.reveal-zoom{
+
+    opacity:0;
+
+    transform:scale(.7);
+
+    transition:1s ease;
+
+}
+
+
+.reveal-zoom.active{
+
+    opacity:1;
+
+    transform:scale(1);
+
+}
+
+/* Animation scroll */
+
+.reveal{
+
+    opacity:0;
+
+    transform:translateY(80px);
+
+    transition:1s ease;
+
+}
+
+
+.reveal.active{
+
+    opacity:1;
+
+    transform:translateY(0);
+
+}
+
+
+/* délai pour les cartes */
+
+.heading-card:nth-child(1){
+
+    transition-delay:.2s;
+
+}
+
+
+.heading-card:nth-child(2){
+
+    transition-delay:.4s;
+
+}
+
+
+.heading-card:nth-child(3){
+
+    transition-delay:.6s;
+
+}
