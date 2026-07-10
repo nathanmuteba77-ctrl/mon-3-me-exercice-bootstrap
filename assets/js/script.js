@@ -8,6 +8,10 @@ const observer = new IntersectionObserver((entries)=>{
 
             entry.target.classList.add("active");
 
+        }else{
+
+            entry.target.classList.remove("active");
+
         }
 
     });
@@ -16,6 +20,6 @@ const observer = new IntersectionObserver((entries)=>{
     threshold:0.2
 });
 
-reveals.forEach(item=>{
-    observer.observe(item);
+reveals.forEach(reveal=>{
+    observer.observe(reveal);
 });

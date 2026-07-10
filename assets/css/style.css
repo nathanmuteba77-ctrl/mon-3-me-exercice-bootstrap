@@ -1375,3 +1375,454 @@ body{
     color:white;
 
 }
+
+/*================ TESTIMONIAL PREMIUM =================*/
+
+.testimonial-card{
+
+    max-width:700px;
+
+    margin:auto;
+
+    padding:40px;
+
+    border-radius:25px;
+
+    background:rgba(255,255,255,.75);
+
+    backdrop-filter:blur(12px);
+
+    box-shadow:0 20px 50px rgba(0,0,0,.15);
+
+    transition:.5s;
+
+}
+
+.testimonial-card:hover{
+
+    transform:translateY(-10px);
+
+}
+
+.client-img{
+
+    width:120px;
+
+    height:120px;
+
+    object-fit:cover;
+
+    border:5px solid #21c9a2;
+
+    transition:.6s;
+
+}
+
+.testimonial-card:hover .client-img{
+
+    transform:scale(1.1) rotate(5deg);
+
+}
+
+.stars{
+
+    color:#FFD700;
+
+    margin-bottom:15px;
+
+    font-size:18px;
+
+}
+
+.testimonial-card h4{
+
+    font-weight:bold;
+
+    margin-bottom:15px;
+
+}
+
+.testimonial-card p{
+
+    line-height:1.8;
+
+    color:#555;
+
+    font-size:17px;
+
+}
+
+.testimonial-card i.fa-quote-left,
+
+.testimonial-card i.fa-quote-right{
+
+    color:#21c9a2;
+
+    font-size:22px;
+
+}
+
+.carousel-control-prev-icon,
+
+.carousel-control-next-icon{
+
+    width:50px;
+
+    height:50px;
+
+    border-radius:50%;
+
+    background-color:#21c9a2;
+
+    background-size:55%;
+
+    transition:.4s;
+
+}
+
+.carousel-control-prev:hover .carousel-control-prev-icon,
+
+.carousel-control-next:hover .carousel-control-next-icon{
+
+    transform:scale(1.15);
+
+    background-color:#0d6efd;
+
+}
+
+.testimonial-card{
+
+    animation:floating 5s ease-in-out infinite;
+
+}
+
+@keyframes floating{
+
+    0%,100%{
+
+        transform:translateY(0);
+
+    }
+
+    50%{
+
+        transform:translateY(-8px);
+
+    }
+
+}
+
+/*==========================
+        FLYER PREMIUM
+===========================*/
+
+.Flyer{
+
+    position:relative;
+
+    overflow:hidden;
+
+}
+
+/* Lumière animée */
+
+.Flyer::before{
+
+    content:"";
+
+    position:absolute;
+
+    width:500px;
+
+    height:500px;
+
+    background:rgba(33,201,162,.12);
+
+    border-radius:50%;
+
+    top:-180px;
+
+    left:-180px;
+
+    filter:blur(90px);
+
+    animation:moveLight 8s infinite alternate;
+
+}
+
+.Flyer::after{
+
+    content:"";
+
+    position:absolute;
+
+    width:400px;
+
+    height:400px;
+
+    background:rgba(13,110,253,.15);
+
+    border-radius:50%;
+
+    right:-150px;
+
+    bottom:-150px;
+
+    filter:blur(90px);
+
+    animation:moveLight2 10s infinite alternate;
+
+}
+
+@keyframes moveLight{
+
+    from{
+
+        transform:translate(0,0);
+
+    }
+
+    to{
+
+        transform:translate(120px,80px);
+
+    }
+
+}
+
+@keyframes moveLight2{
+
+    from{
+
+        transform:translate(0,0);
+
+    }
+
+    to{
+
+        transform:translate(-100px,-70px);
+
+    }
+
+}
+
+/* Icône Flyer */
+
+.Flyer h2 i{
+
+    color:#2eb897;
+
+    animation:pulse 2s infinite;
+
+}
+
+@keyframes pulse{
+
+    0%,100%{
+
+        transform:scale(1);
+
+    }
+
+    50%{
+
+        transform:scale(1.25);
+
+    }
+
+}
+
+/* Réseaux sociaux */
+
+.social-icons a{
+
+    transition:.4s;
+
+}
+
+.social-icons a:hover{
+
+    transform:translateY(-10px) rotate(360deg) scale(1.15);
+
+    box-shadow:0 12px 30px rgba(0,0,0,.25);
+
+}
+
+/* Newsletter */
+
+.input-group{
+
+    box-shadow:0 15px 40px rgba(0,0,0,.15);
+
+    border-radius:35px;
+
+    overflow:hidden;
+
+}
+
+.input-group input{
+
+    transition:.4s;
+
+}
+
+.input-group input:focus{
+
+    transform:scale(1.02);
+
+    box-shadow:none;
+
+}
+
+.input-group .btn{
+
+    transition:.4s;
+
+}
+
+.input-group .btn:hover{
+
+    background:#21c9a2;
+
+    transform:scale(1.05);
+
+}
+
+/* Animation du texte */
+
+.Flyer h2,
+.Flyer h3{
+
+    transition:.4s;
+
+}
+
+.Flyer h2:hover,
+.Flyer h3:hover{
+
+    letter-spacing:2px;
+
+}
+/* Apparition */
+
+.reveal{
+
+    opacity:0;
+
+    transform:translateY(80px);
+
+    transition:1s;
+
+}
+
+.reveal.active{
+
+    opacity:1;
+
+    transform:translateY(0);
+
+}
+
+/* Gauche */
+
+.reveal-left{
+
+    transform:translateX(-100px);
+
+}
+
+.reveal-left.active{
+
+    transform:translateX(0);
+
+}
+
+/* Droite */
+
+.reveal-right{
+
+    transform:translateX(100px);
+
+}
+
+.reveal-right.active{
+
+    transform:translateX(0);
+
+}
+
+/* Zoom */
+
+.reveal-zoom{
+
+    transform:scale(.7);
+
+}
+
+.reveal-zoom.active{
+
+    transform:scale(1);
+
+}
+
+/* Navbar */
+
+.navbar-scroll{
+
+    background:#0c2a2d !important;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.3);
+
+    transition:.4s;
+
+}
+
+/* Bouton retour */
+
+#topBtn{
+
+    position:fixed;
+
+    right:25px;
+
+    bottom:25px;
+
+    width:55px;
+
+    height:55px;
+
+    border:none;
+
+    border-radius:50%;
+
+    background:#21c9a2;
+
+    color:white;
+
+    cursor:pointer;
+
+    opacity:0;
+
+    pointer-events:none;
+
+    transition:.4s;
+
+    z-index:9999;
+
+}
+
+#topBtn.show{
+
+    opacity:1;
+
+    pointer-events:auto;
+
+}
+
+#topBtn:hover{
+
+    transform:translateY(-5px);
+
+    background:#0d6efd;
+
+}
