@@ -1,21 +1,4 @@
-const bars = document.querySelectorAll(".fill");
-
-bars.forEach(bar => {
-
-    const finalWidth = bar.getAttribute("style").match(/width:\s*([^;]+)/)[1];
-
-    bar.style.width = "0";
-
-    setTimeout(() => {
-        bar.style.width = finalWidth;
-    }, 100);
-
-});
-
-
-
 const reveals = document.querySelectorAll(".reveal");
-
 
 const observer = new IntersectionObserver((entries)=>{
 
@@ -30,14 +13,9 @@ const observer = new IntersectionObserver((entries)=>{
     });
 
 },{
-
-    threshold:0.15
-
+    threshold:0.2
 });
 
-
-reveals.forEach(element=>{
-
-    observer.observe(element);
-
+reveals.forEach(item=>{
+    observer.observe(item);
 });
