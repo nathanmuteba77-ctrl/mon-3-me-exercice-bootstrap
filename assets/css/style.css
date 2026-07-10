@@ -1850,3 +1850,27 @@ section{
     opacity:1;
     transform:translate(0) scale(1);
 }
+@media(max-width:991px){
+
+    .navbar-nav{
+        text-align:center;
+        padding-top:20px;
+    }
+
+
+    .nav-item{
+        margin:10px 0;
+    }
+
+
+    .nav-link{
+        display:inline-block;
+    }
+
+
+    .custom-btn,
+    .custon-btn{
+        padding:8px 20px;
+    }
+
+}
