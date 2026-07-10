@@ -1,14 +1,14 @@
 const reveals = document.querySelectorAll(".reveal");
 
-const observer = new IntersectionObserver((entries)=>{
+const observer = new IntersectionObserver((entries) => {
 
-    entries.forEach(entry=>{
+    entries.forEach(entry => {
 
-        if(entry.isIntersecting){
+        if (entry.isIntersecting) {
 
             entry.target.classList.add("active");
 
-        }else{
+        } else {
 
             entry.target.classList.remove("active");
 
@@ -16,10 +16,8 @@ const observer = new IntersectionObserver((entries)=>{
 
     });
 
-},{
-    threshold:0.2
+}, {
+    threshold: 0.2
 });
 
-reveals.forEach(reveal=>{
-    observer.observe(reveal);
-});
+reveals.forEach(reveal => observer.observe(reveal));

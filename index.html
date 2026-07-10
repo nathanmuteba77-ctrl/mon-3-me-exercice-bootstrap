@@ -14,54 +14,77 @@
 </head>
 <body>
 
-<nav class="navbar navbar-expand-lg navbar-dark navside shadow">
+<nav class="navbar navbar-expand-lg navbar-dark navside shadow fixed-top reveal">
+
     <div class="container-fluid">
 
         <!-- Logo -->
         <a class="navbar-brand fw-bold" href="#">
-    <i class="fa-solid fa-store"></i>
-    Flyer
-</a>
+            <i class="fa-solid fa-store"></i>
+            Flyer
+        </a>
 
         <!-- Bouton responsive -->
-        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMenu">
+        <button class="navbar-toggler"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#navbarMenu"
+                aria-controls="navbarMenu"
+                aria-expanded="false"
+                aria-label="Toggle navigation">
+
             <span class="navbar-toggler-icon"></span>
+
         </button>
 
-        <!-- Liens -->
+        <!-- Menu -->
         <div class="collapse navbar-collapse" id="navbarMenu">
 
-            <ul class="navbar-nav ms-auto">
-                <li class="nav-item">
-                    <a class="custon-btn nav-link" href="#">Accueil</a>
+            <ul class="navbar-nav ms-auto align-items-lg-center">
+
+                <li class="nav-item reveal reveal-left">
+                    <a class="custon-btn nav-link" href="#hero">
+                        Accueil
+                    </a>
                 </li>
 
-                <li class="nav-item">
-                    <a class="custom-btn nav-link" href="#">À propos</a>
+                <li class="nav-item reveal reveal-left">
+                    <a class="custom-btn nav-link" href="#about">
+                        À propos
+                    </a>
                 </li>
 
-                <li class="nav-item">
-                    <a class="custom-btn nav-link" href="#">Services</a>
+                <li class="nav-item reveal reveal-up">
+                    <a class="custom-btn nav-link" href="#services">
+                        Services
+                    </a>
                 </li>
 
-                <li class="nav-item">
-                    <a class="custom-btn nav-link" href="#">Portfolio</a>
+                <li class="nav-item reveal reveal-right">
+                    <a class="custom-btn nav-link" href="#portfolio">
+                        Portfolio
+                    </a>
                 </li>
 
-                <li class="nav-item">
-                    <a class="custom-btn nav-link" href="#">Contact</a>
+                <li class="nav-item reveal reveal-right">
+                    <a class="custom-btn nav-link" href="#contact">
+                        Contact
+                    </a>
                 </li>
-                <li class="nav-item">
+
+                <li class="nav-item reveal reveal-zoom">
                     <a class="custon-btn nav-link" href="#">
-    <i class="fa-solid fa-user"></i>
-    Connexion
-</a>
+                        <i class="fa-solid fa-user me-1"></i>
+                        Connexion
+                    </a>
                 </li>
+
             </ul>
 
-
         </div>
+
     </div>
+
 </nav>
 <section class="hero">
 
@@ -124,21 +147,19 @@
 
         <div class="row py-3 justify-content-center">
 
-            <div class="col-lg-3 heading-card reveal-up">
+            <div class="col-lg-3 heading-card reveal reveal-up">
                 <h1><i class="fa-solid fa-gem"></i></h1>
                 <h2 class="fw-bold" style="color: aqua;">Heading 1</h2>
                 <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Dignissimos veniam voluptas rem excepturi pariatur animi.</p>
             </div>
 
-
-            <div class="col-lg-3 heading-card reveal-zoom">
+            <div class="col-lg-3 heading-card reveal reveal-zoom">
                 <h1><i class="fa-solid fa-mobile-screen"></i></h1>
                 <h2 class="fw-bold" style="color: aqua;">Heading 2</h2>
                 <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Dignissimos veniam voluptas rem excepturi pariatur animi.</p>
             </div>
 
-
-            <div class="col-lg-3 heading-card reveal-right">
+            <div class="col-lg-3 heading-card reveal reveal-right">
                 <h1><i class="fa-solid fa-chart-line"></i></h1>
                 <h2 class="fw-bold" style="color: aqua;">Heading 3</h2>
                 <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Dignissimos veniam voluptas rem excepturi pariatur animi.</p>

@@ -1826,3 +1826,27 @@ body{
     background:#0d6efd;
 
 }
+html{
+    scroll-behavior:smooth;
+}
+
+section{
+    scroll-margin-top:90px;
+}
+.reveal,
+.reveal-up,
+.reveal-left,
+.reveal-right,
+.reveal-zoom{
+    opacity:0;
+    transition:1s;
+}
+
+.reveal.active,
+.reveal-up.active,
+.reveal-left.active,
+.reveal-right.active,
+.reveal-zoom.active{
+    opacity:1;
+    transform:translate(0) scale(1);
+}
